@@ -1,0 +1,7 @@
+{
+  "name":"小键盘滚轮 | Numpad Mouse",
+  "description":"用小键盘代替鼠标滚轮。加号向上滚，数字区回车向下滚，减号按住或松开中键。矿车轨道上长按 120 毫秒后，每 80 毫秒滚动一次。指针位置由触控板或鼠标控制。请先退出同功能 AHK 脚本。需要开启 JS Modding。\nNumpad + scrolls up, Enter scrolls down and − holds the middle button.\nTeclado numérico: + desplaza hacia arriba, Intro hacia abajo y − mantiene pulsado el botón central.",
+  "version":"0.3.0","packFormatVersion":1,"apiVersion":2,
+  "uuid":"local.numpadmouse.834a991c",
+  "js":{"entry":"scripts/main.js","requiresTrustedExecution":true}
+}
