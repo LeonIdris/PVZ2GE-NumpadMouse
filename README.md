@@ -44,3 +44,7 @@ Use the numeric keypad to simulate mouse wheel scrolling and middle mouse button
 Hold a scroll key to move minecarts continuously.
 
 Download the latest release, import the ZIP into GP-Next and enable JS Modding.
+
+## 许可协议
+
+[MIT](LICENSE) 仅适用于 LeonIdris 有权独立授权的原创代码和文档。游戏原有内容和第三方素材仍受各自的许可条款约束。
